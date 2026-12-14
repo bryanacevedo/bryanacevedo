@@ -10,7 +10,7 @@ How much of your open pipeline do the records support? Drop in a HubSpot or Sale
 
 **[Try it](https://bryanacevedo.github.io/crm-trust-audit/)** · [Code](https://github.com/bryanacevedo/crm-trust-audit) (MIT)
 
-[![The sample audit: $5,907,000 open pipeline walked down to $4,424,500 that passes every check](crm-trust-audit.png)](https://bryanacevedo.github.io/crm-trust-audit/)
+[![The sample audit: $5,907,000 open pipeline walked down to $4,424,500 that passes every check](crm-trust-audit-preview.png)](https://bryanacevedo.github.io/crm-trust-audit/)
 
 ## Demos
 
