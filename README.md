@@ -14,4 +14,6 @@ Three working demos, each on a sample company with invented data. The code is pr
 | [Market Desk](https://market-desk-demo.leandrive.io) | Ideal customer and market sizing as ranges, then tiers and territories with capacity. |
 | [Events Desk](https://events-desk-demo.leandrive.io) | An event's pipeline from seat request to meetings, with a person approving every spend. |
 
+Code you can read: [GTM Backlog](https://github.com/Leandrive-io/gtm-backlog), the backlog for a GTM engineering team, with requests ranked by revenue and results checked after they ship.
+
 More about me: [bryan.leandrive.io](https://bryan.leandrive.io)
